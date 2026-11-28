@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "jd-skills": {
+      "source": {
+        "source": "github",
+        "repo": "historiocity/claude-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "global-skills@jd-skills": true
+  }
+}
